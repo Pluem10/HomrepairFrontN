@@ -1,0 +1,33 @@
+@plugin "daisyui";
+@import "tailwindcss";
+
+/* Ensure form controls remain readable in dark/green themes */
+input,
+textarea,
+select,
+.input,
+.textarea,
+.select {
+	background-color: #ffffff !important;
+	color: #0f172a !important; /* slate-900 */
+	border-color: #e5e7eb !important; /* gray-200 */
+}
+
+::placeholder {
+	color: #94a3b8 !important; /* gray-400 */
+	opacity: 1;
+}
+
+/* Buttons: keep contrast for primary/ghost when theme is dark */
+.btn,
+.button {
+	color: inherit;
+}
+
+/* Inputs focus style */
+input:focus,
+textarea:focus,
+select:focus {
+	box-shadow: 0 0 0 3px rgba(59,130,246,0.15) !important; /* blue-500 at low opacity */
+	outline: none !important;
+}
